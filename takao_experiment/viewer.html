@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takao 骨格と部品の比較</title>
+  <style>
+    :root { color-scheme: light; --ink:#1c302d; --muted:#4e6760; --teal:#087d75; --paper:#f5f4ee; --line:#d5dfd6; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:15px/1.65 system-ui,sans-serif; }
+    header { padding:40px max(24px, calc((100vw - 1130px)/2)) 27px; border-bottom:1px solid var(--line); background:#e2ebe3; }
+    header p { color:var(--muted); margin:0 0 6px; }
+    h1 { margin:0; letter-spacing:-.04em; font-size:clamp(27px,4.9vw,46px); line-height:1.2; }
+    h2 { font-size:21px; margin:0 0 13px; }
+    h3 { font-size:14px; font-weight:650; margin:0; }
+    main { max-width:1180px; margin:0 auto; padding:26px 24px 45px; }
+    section { margin:0 0 34px; }
+    .controls { display:flex; align-items:end; gap:12px; flex-wrap:wrap; margin-bottom:13px; }
+    label { display:grid; gap:3px; font-weight:600; font-size:13px; }
+    input, select, button { color:var(--ink); background:white; border:1px solid #aabdaf; border-radius:6px; padding:7px 10px; min-height:40px; font:inherit; }
+    #search { width:11.5rem; }
+    #glyph { min-width:12rem; }
+    button { cursor:pointer; }
+    button:hover, button[aria-pressed="true"] { border-color:var(--teal); background:#e3f3ea; }
+    :focus-visible { outline:3px solid #368e77; outline-offset:2px; }
+    .examples, .modes, .resources { display:flex; flex-wrap:wrap; gap:7px; }
+    .resources { gap:4px 17px; }
+    .examples { margin-bottom:15px; }
+    .label { color:var(--muted); font-size:.84em; }
+    .summary { padding:11px 0; min-height:36px; border-top:1px solid var(--line); }
+    .summary a, .resources a { color:#05625d; }
+    pre { white-space:pre-wrap; overflow-wrap:anywhere; font-family:ui-monospace,monospace; margin:8px 0; background:#fff; padding:8px 12px; border:1px solid var(--line); border-radius:5px; }
+    .panels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:10px; }
+    .panel { background:white; border:1px solid var(--line); border-radius:8px; padding:12px; min-width:0; }
+    .panel p { font-size:13px; color:var(--muted); margin:6px 0 0; }
+    .panel svg { width:100%; height:auto; display:block; }
+    .panel path { stroke-linecap:round; stroke-linejoin:round; }
+    .hint { color:var(--muted); margin:6px 0; max-width:75ch; font-size:14px; }
+    #history { color:#784727; }
+    [hidden] { display:none !important; }
+    @media(max-width:680px) { .panels { grid-template-columns:1fr; } .panel svg { max-height:270px; } main { padding:18px 14px; } #glyph { min-width:9rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p id="font"></p>
+    <h1>Takao 骨格と部品の比較</h1>
+  </header>
+  <main>
+    <section aria-labelledby="sample-heading">
+      <h2 id="sample-heading">字形を比較</h2>
+      <div class="controls">
+        <label>文字または U+ コード<input id="search" type="search" autocomplete="off"></label>
+        <label>構造の標本群<select id="family"></select></label>
+        <label>字形<select id="glyph"></select></label>
+      </div>
+      <div id="examples" class="examples" aria-label="代表字"></div>
+      <div class="summary">
+        <div><strong id="sample-label"></strong> <a id="json-link">骨格 JSON</a></div>
+        <div id="history"></div>
+        <pre id="recipe" hidden></pre>
+        <div class="modes" id="modes" aria-label="和田研の部品モデル"></div>
+      </div>
+      <div class="panels" id="glyph-panels"></div>
+      <p class="hint">重ね合わせの薄い塗りは Takao の輪郭、色線は和田研の部品骨格です。距離は平均対称最近傍距離で、400 単位を 1 em とします。配置の当てはめには対象の骨格を使っています。</p>
+    </section>
+    <section id="pair-study" aria-labelledby="pair-heading" hidden>
+      <h2 id="pair-heading">Takao 内で同じ部品を比較</h2>
+      <div class="controls"><label>抽出した部品の組合せ<select id="pairs"></select></label></div>
+      <div class="panels" id="pair-panels"></div>
+      <p class="hint">灰色の線は配置先から取り出した部品です。色線は別の字に含まれていた同じ部品を移した結果です。</p>
+    </section>
+    <section aria-labelledby="resource-heading">
+      <h2 id="resource-heading">実測データ</h2>
+      <nav id="resources" class="resources" aria-label="実測データ"></nav>
+    </section>
+  </main>
+  <script type="application/json" id="study">__STUDY_DATA__</script>
+  <script>
+    'use strict';
+    const study = JSON.parse(document.getElementById('study').textContent);
+    const byId = id => document.getElementById(id);
+    const colors = ['#087d75','#a6435e','#7054ae','#a26327','#315b9b'];
+    const ns = 'http://www.w3.org/2000/svg';
+    const modeNames = {move:'移動だけ',uniform:'等方拡縮',scale:'異方拡縮',affine:'アフィン',warp:'内部変形',historical:'異なる部品候補'};
+    const historyNames = {
+      'jis2004-example-change':'JIS2004 の例示字形変更', 'jis1997-disunified-base':'JIS97 で旧形との包摂を解除',
+      'jis2000-separate-restoration':'JIS2000 の別符号で復活', 'jis2004-separate-addition':'JIS2004 で別符号を追加',
+      'jis2004-separate-base':'JIS2004 で別符号が追加された既存字'
+    };
+    const resourceNames = {'glyph_metrics.csv':'字形別の指標', 'variant_metrics.csv':'しんにょうの点画比較',
+      'historical_candidates.csv':'旧部品の置換候補', 'within_font_metrics.csv':'同一書体での部品比較',
+      'jis_literal_component_check.csv':'同じTakaoの部品照合', 'jis_separate_code_fits.csv':'別符号の生成試作',
+      'jis_selected_structures.json':'字形差を反映した構造式',
+      'deformation_rules.json':'共通配置・変形ルール', 'part_library.json':'抽出部品データ',
+      'compact_skeletons.json':'簡略化した骨格', 'radius_refined_skeletons.json':'半径を精密化した骨格'};
+    byId('font').textContent = `${study.font} ${study.version} · ${study.glyphs.length} 字`;
+    let selectedModel = 'affine';
+
+    function option(select, value, label) {
+      const element = document.createElement('option');
+      element.value = value;
+      element.textContent = label;
+      select.append(element);
+    }
+
+    function path(d, attributes) {
+      const item = document.createElementNS(ns, 'path');
+      item.setAttribute('d', d);
+      for (const [key, value] of Object.entries(attributes)) item.setAttribute(key, value);
+      return item;
+    }
+
+    function line(d, stroke, width) {
+      return path(d, {fill:'none', stroke, 'stroke-width':width});
+    }
+
+    function fill(d, color, rule) {
+      return path(d, {fill:color, 'fill-rule':rule});
+    }
+
+    function panel(parent, title, caption, drawings) {
+      const card = document.createElement('article');
+      card.className = 'panel';
+      const heading = document.createElement('h3');
+      heading.textContent = title;
+      const svg = document.createElementNS(ns, 'svg');
+      svg.setAttribute('viewBox', '-24 -24 448 448');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.append(...drawings);
+      const score = document.createElement('p');
+      score.textContent = caption;
+      card.append(heading, svg, score);
+      parent.append(card);
+    }
+
+    function showGlyph(character) {
+      const selected = study.glyphs.find(glyph => glyph.character === character);
+      if (!selected) return;
+      const modes = Object.keys(selected.methods);
+      if (!modes.includes(selectedModel)) selectedModel = modes.includes('affine') ? 'affine' : modes[0];
+      const current = selected.methods[selectedModel];
+      byId('sample-label').textContent = `${selected.character} · ${selected.codepoint}`;
+      byId('json-link').href = selected.file;
+      const history = selected.history;
+      const detail = [];
+      if (history) {
+        for (const entry of [history, ...(history.additional_history ?? [])]) {
+          detail.push(historyNames[entry.class] + (entry.position ? ` ${entry.position}` : ''));
+        }
+      }
+      if (selected.variant?.target_dot_count) detail.push(`独立点候補 ${selected.variant.target_dot_count} 個（旧定義は ${selected.variant.legacy_dots} 個）`);
+      byId('history').textContent = detail.join(' · ');
+      byId('recipe').hidden = !selected.structure;
+      byId('recipe').textContent = selected.structure ? `和田研 ${JSON.stringify(selected.structure)}` : '';
+      if (selected.variant && selectedModel === 'historical') byId('recipe').textContent += `\n候補   ${JSON.stringify(selected.variant.alternative_structure)}`;
+      const buttons = byId('modes');
+      buttons.replaceChildren();
+      for (const name of modes) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = modeNames[name];
+        button.setAttribute('aria-pressed', name === selectedModel);
+        button.addEventListener('click', () => { selectedModel = name; showGlyph(character); });
+        buttons.append(button);
+      }
+      const panels = byId('glyph-panels');
+      panels.replaceChildren();
+      panel(panels, 'Takao のアウトライン', '', [fill(selected.original,'#172d29','nonzero')]);
+      panel(panels, '保存した骨格から復元', `骨格の再描画 IoU ${(100*selected.iou).toFixed(2)}% · ベクター IoU ${(100*selected.vector_iou).toFixed(2)}%`,
+            [fill(selected.restored,'#172d29','evenodd'), line(selected.medial,'#9bd5c6',2.25)]);
+      panel(panels, current ? '和田研の部品を重ね合わせ' : 'Takao の中心線', current ? `骨格距離 ${current.mean.toFixed(2)}` : '',
+            [fill(selected.original,'#e0e7e4','nonzero'), ...(current ? current.paths.map((d,i) => line(d,colors[i % colors.length],4)) : [line(selected.medial,colors[0],3)])]);
+    }
+
+    function filter(preferred) {
+      const search = byId('search').value.trim().toUpperCase();
+      const family = byId('family').value;
+      const glyphs = study.glyphs.filter(glyph => (!family || family === glyph.family) &&
+        (!search || glyph.character.includes(search) || glyph.codepoint.includes(search)));
+      const field = byId('glyph');
+      field.replaceChildren();
+      for (const item of glyphs) option(field,item.character,`${item.character} · ${item.codepoint}`);
+      const choice = glyphs.find(item => item.character === preferred) ?? glyphs[0];
+      if (choice) {
+        field.value = choice.character;
+        showGlyph(choice.character);
+      } else {
+        byId('glyph-panels').replaceChildren();
+        byId('sample-label').textContent = '該当する字形がありません';
+        byId('modes').replaceChildren();
+        byId('json-link').removeAttribute('href');
+        byId('history').textContent = '';
+        byId('recipe').hidden = true;
+      }
+    }
+
+    option(byId('family'), '', 'すべて');
+    for (const family of new Set(study.glyphs.map(item => item.family))) option(byId('family'),family,family);
+    byId('family').addEventListener('change', () => filter());
+    byId('search').addEventListener('input', () => filter());
+    byId('glyph').addEventListener('change', event => showGlyph(event.currentTarget.value));
+    for (const character of study.featured) {
+      const button = document.createElement('button');
+      button.textContent = character;
+      button.type = 'button';
+      button.addEventListener('click', () => { byId('search').value = ''; byId('family').value = ''; selectedModel = 'affine'; filter(character); });
+      byId('examples').append(button);
+    }
+    filter(study.featured[0]);
+
+    if (study.comparisons.length) {
+      byId('pair-study').hidden = false;
+      for (const [index,item] of study.comparisons.entries()) option(byId('pairs'),index,`${item.source} → ${item.target} · ${item.reference}`);
+      function showPair() {
+        const item = study.comparisons[Number(byId('pairs').value)];
+        const parent = byId('pair-panels');
+        parent.replaceChildren();
+        const background = () => line(item.reference_path,'#a4b6b2',5);
+        const caption = (distance,iou) => `骨格距離 ${distance.toFixed(2)}` + (iou == null ? '' : ` · 輪郭 IoU ${(iou*100).toFixed(1)}%`);
+        panel(parent,'比較先の中心線','',[background()]);
+        panel(parent,'アフィン変換',caption(item.affine_mean,item.affine_iou),[background(),line(item.affine,colors[1],3)]);
+        panel(parent,'内部変形',caption(item.warp_mean,item.warp_iou),[background(),line(item.warp,colors[0],3)]);
+      }
+      byId('pairs').addEventListener('change',showPair);
+      const featured = study.comparisons.findIndex(item => item.source === '問' && item.target === '閣');
+      if (featured >= 0) byId('pairs').value = featured;
+      showPair();
+    }
+
+    for (const resource of study.resources) {
+      const link = document.createElement('a');
+      link.href = resource;
+      link.textContent = resourceNames[resource] ?? resource;
+      byId('resources').append(link);
+    }
+  </script>
+</body>
+</html>

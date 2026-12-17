@@ -1,0 +1,1345 @@
+{
+  "sources": {
+    "overview": "https://www.asahi-net.or.jp/~ax2s-kmtn/ref/jisrev.html",
+    "jis2004": "https://www.asahi-net.or.jp/~ax2s-kmtn/ref/jis2000-2004.html",
+    "restored": "https://www.asahi-net.or.jp/~ax2s-kmtn/ref/jis_restore.html",
+    "ipa": "https://moji.or.jp/ipafont/fontspec/"
+  },
+  "example_glyph_changes_2004": {
+    "逢": {
+      "codepoint": "U+9022",
+      "position": "1-16-9",
+      "jis": "3029",
+      "position_check": "matched"
+    },
+    "芦": {
+      "codepoint": "U+82A6",
+      "position": "1-16-18",
+      "jis": "3032",
+      "position_check": "matched"
+    },
+    "飴": {
+      "codepoint": "U+98F4",
+      "position": "1-16-27",
+      "jis": "303B",
+      "position_check": "matched"
+    },
+    "溢": {
+      "codepoint": "U+6EA2",
+      "position": "1-16-78",
+      "jis": "306E",
+      "position_check": "matched"
+    },
+    "茨": {
+      "codepoint": "U+8328",
+      "position": "1-16-81",
+      "jis": "3071",
+      "position_check": "matched"
+    },
+    "鰯": {
+      "codepoint": "U+9C2F",
+      "position": "1-16-83",
+      "jis": "3073",
+      "position_check": "matched"
+    },
+    "淫": {
+      "codepoint": "U+6DEB",
+      "position": "1-16-92",
+      "jis": "307C",
+      "position_check": "matched"
+    },
+    "迂": {
+      "codepoint": "U+8FC2",
+      "position": "1-17-10",
+      "jis": "312A",
+      "position_check": "matched"
+    },
+    "厩": {
+      "codepoint": "U+53A9",
+      "position": "1-17-25",
+      "jis": "3139",
+      "position_check": "matched"
+    },
+    "噂": {
+      "codepoint": "U+5642",
+      "position": "1-17-29",
+      "jis": "313D",
+      "position_check": "matched"
+    },
+    "餌": {
+      "codepoint": "U+990C",
+      "position": "1-17-34",
+      "jis": "3142",
+      "position_check": "matched"
+    },
+    "襖": {
+      "codepoint": "U+8956",
+      "position": "1-18-8",
+      "jis": "3228",
+      "position_check": "matched"
+    },
+    "迦": {
+      "codepoint": "U+8FE6",
+      "position": "1-18-64",
+      "jis": "3260",
+      "position_check": "matched"
+    },
+    "牙": {
+      "codepoint": "U+7259",
+      "position": "1-18-71",
+      "jis": "3267",
+      "position_check": "matched"
+    },
+    "廻": {
+      "codepoint": "U+5EFB",
+      "position": "1-18-86",
+      "jis": "3276",
+      "position_check": "matched"
+    },
+    "恢": {
+      "codepoint": "U+6062",
+      "position": "1-18-90",
+      "jis": "327A",
+      "position_check": "matched"
+    },
+    "晦": {
+      "codepoint": "U+6666",
+      "position": "1-19-2",
+      "jis": "3322",
+      "position_check": "matched"
+    },
+    "蟹": {
+      "codepoint": "U+87F9",
+      "position": "1-19-10",
+      "jis": "332A",
+      "position_check": "matched"
+    },
+    "葛": {
+      "codepoint": "U+845B",
+      "position": "1-19-75",
+      "jis": "336B",
+      "position_check": "matched"
+    },
+    "鞄": {
+      "codepoint": "U+9784",
+      "position": "1-19-83",
+      "jis": "3373",
+      "position_check": "matched"
+    },
+    "釜": {
+      "codepoint": "U+91DC",
+      "position": "1-19-88",
+      "jis": "3378",
+      "position_check": "matched"
+    },
+    "翰": {
+      "codepoint": "U+7FF0",
+      "position": "1-20-45",
+      "jis": "344D",
+      "position_check": "matched"
+    },
+    "翫": {
+      "codepoint": "U+7FEB",
+      "position": "1-20-69",
+      "jis": "3465",
+      "position_check": "matched"
+    },
+    "徽": {
+      "codepoint": "U+5FBD",
+      "position": "1-21-11",
+      "jis": "352B",
+      "position_check": "matched"
+    },
+    "祇": {
+      "codepoint": "U+7947",
+      "position": "1-21-32",
+      "jis": "3540",
+      "position_check": "matched"
+    },
+    "汲": {
+      "codepoint": "U+6C72",
+      "position": "1-21-66",
+      "jis": "3562",
+      "position_check": "matched"
+    },
+    "灸": {
+      "codepoint": "U+7078",
+      "position": "1-21-68",
+      "jis": "3564",
+      "position_check": "matched"
+    },
+    "笈": {
+      "codepoint": "U+7B08",
+      "position": "1-21-72",
+      "jis": "3568",
+      "position_check": "matched"
+    },
+    "卿": {
+      "codepoint": "U+537F",
+      "position": "1-22-10",
+      "jis": "362A",
+      "position_check": "matched"
+    },
+    "饗": {
+      "codepoint": "U+9957",
+      "position": "1-22-34",
+      "jis": "3642",
+      "position_check": "matched"
+    },
+    "僅": {
+      "codepoint": "U+50C5",
+      "position": "1-22-47",
+      "jis": "364F",
+      "position_check": "matched"
+    },
+    "喰": {
+      "codepoint": "U+55B0",
+      "position": "1-22-84",
+      "jis": "3674",
+      "position_check": "matched"
+    },
+    "櫛": {
+      "codepoint": "U+6ADB",
+      "position": "1-22-91",
+      "jis": "367B",
+      "position_check": "matched"
+    },
+    "屑": {
+      "codepoint": "U+5C51",
+      "position": "1-22-93",
+      "jis": "367D",
+      "position_check": "matched"
+    },
+    "粂": {
+      "codepoint": "U+7C82",
+      "position": "1-23-9",
+      "jis": "3729",
+      "position_check": "matched"
+    },
+    "祁": {
+      "codepoint": "U+7941",
+      "position": "1-23-23",
+      "jis": "3737",
+      "position_check": "matched"
+    },
+    "隙": {
+      "codepoint": "U+9699",
+      "position": "1-23-68",
+      "jis": "3764",
+      "position_check": "matched"
+    },
+    "倦": {
+      "codepoint": "U+5026",
+      "position": "1-23-81",
+      "jis": "3771",
+      "position_check": "matched"
+    },
+    "捲": {
+      "codepoint": "U+6372",
+      "position": "1-23-94",
+      "jis": "377E",
+      "position_check": "matched"
+    },
+    "牽": {
+      "codepoint": "U+727D",
+      "position": "1-24-3",
+      "jis": "3823",
+      "position_check": "matched"
+    },
+    "鍵": {
+      "codepoint": "U+9375",
+      "position": "1-24-16",
+      "jis": "3830",
+      "position_check": "matched"
+    },
+    "諺": {
+      "codepoint": "U+8AFA",
+      "position": "1-24-33",
+      "jis": "3841",
+      "position_check": "matched"
+    },
+    "巷": {
+      "codepoint": "U+5DF7",
+      "position": "1-25-11",
+      "jis": "392B",
+      "position_check": "matched"
+    },
+    "梗": {
+      "codepoint": "U+6897",
+      "position": "1-25-28",
+      "jis": "393C",
+      "position_check": "matched"
+    },
+    "膏": {
+      "codepoint": "U+818F",
+      "position": "1-25-49",
+      "jis": "3951",
+      "position_check": "matched"
+    },
+    "鵠": {
+      "codepoint": "U+9D60",
+      "position": "1-25-84",
+      "jis": "3974",
+      "position_check": "matched"
+    },
+    "甑": {
+      "codepoint": "U+7511",
+      "position": "1-25-89",
+      "jis": "3979",
+      "position_check": "matched"
+    },
+    "叉": {
+      "codepoint": "U+53C9",
+      "position": "1-26-21",
+      "jis": "3A35",
+      "position_check": "matched"
+    },
+    "榊": {
+      "codepoint": "U+698A",
+      "position": "1-26-71",
+      "jis": "3A67",
+      "position_check": "matched"
+    },
+    "薩": {
+      "codepoint": "U+85A9",
+      "position": "1-27-7",
+      "jis": "3B27",
+      "position_check": "matched"
+    },
+    "鯖": {
+      "codepoint": "U+9BD6",
+      "position": "1-27-10",
+      "jis": "3B2A",
+      "position_check": "matched"
+    },
+    "錆": {
+      "codepoint": "U+9306",
+      "position": "1-27-12",
+      "jis": "3B2C",
+      "position_check": "matched"
+    },
+    "鮫": {
+      "codepoint": "U+9BAB",
+      "position": "1-27-13",
+      "jis": "3B2D",
+      "position_check": "matched"
+    },
+    "餐": {
+      "codepoint": "U+9910",
+      "position": "1-27-33",
+      "jis": "3B41",
+      "position_check": "matched"
+    },
+    "杓": {
+      "codepoint": "U+6753",
+      "position": "1-28-61",
+      "jis": "3C5D",
+      "position_check": "matched"
+    },
+    "灼": {
+      "codepoint": "U+707C",
+      "position": "1-28-62",
+      "jis": "3C5E",
+      "position_check": "matched"
+    },
+    "酋": {
+      "codepoint": "U+914B",
+      "position": "1-29-22",
+      "jis": "3D36",
+      "position_check": "matched"
+    },
+    "楯": {
+      "codepoint": "U+696F",
+      "position": "1-29-61",
+      "jis": "3D5D",
+      "position_check": "matched"
+    },
+    "薯": {
+      "codepoint": "U+85AF",
+      "position": "1-29-82",
+      "jis": "3D72",
+      "position_check": "matched"
+    },
+    "藷": {
+      "codepoint": "U+85F7",
+      "position": "1-29-83",
+      "jis": "3D73",
+      "position_check": "matched"
+    },
+    "哨": {
+      "codepoint": "U+54E8",
+      "position": "1-30-5",
+      "jis": "3E25",
+      "position_check": "matched"
+    },
+    "鞘": {
+      "codepoint": "U+9798",
+      "position": "1-30-68",
+      "jis": "3E64",
+      "position_check": "matched"
+    },
+    "杖": {
+      "codepoint": "U+6756",
+      "position": "1-30-83",
+      "jis": "3E73",
+      "position_check": "matched"
+    },
+    "蝕": {
+      "codepoint": "U+8755",
+      "position": "1-31-10",
+      "jis": "3F2A",
+      "position_check": "matched"
+    },
+    "訊": {
+      "codepoint": "U+8A0A",
+      "position": "1-31-54",
+      "jis": "3F56",
+      "position_check": "matched"
+    },
+    "逗": {
+      "codepoint": "U+9017",
+      "position": "1-31-64",
+      "jis": "3F60",
+      "position_check": "matched"
+    },
+    "摺": {
+      "codepoint": "U+647A",
+      "position": "1-32-2",
+      "jis": "4022",
+      "position_check": "matched"
+    },
+    "撰": {
+      "codepoint": "U+64B0",
+      "position": "1-32-81",
+      "jis": "4071",
+      "position_check": "matched"
+    },
+    "煎": {
+      "codepoint": "U+714E",
+      "position": "1-32-89",
+      "jis": "4079",
+      "position_check": "matched"
+    },
+    "煽": {
+      "codepoint": "U+717D",
+      "position": "1-32-90",
+      "jis": "407A",
+      "position_check": "matched"
+    },
+    "穿": {
+      "codepoint": "U+7A7F",
+      "position": "1-32-92",
+      "jis": "407C",
+      "position_check": "matched"
+    },
+    "箭": {
+      "codepoint": "U+7BAD",
+      "position": "1-32-93",
+      "jis": "407D",
+      "position_check": "matched"
+    },
+    "詮": {
+      "codepoint": "U+8A6E",
+      "position": "1-33-7",
+      "jis": "4127",
+      "position_check": "matched"
+    },
+    "噌": {
+      "codepoint": "U+564C",
+      "position": "1-33-25",
+      "jis": "4139",
+      "position_check": "matched"
+    },
+    "遡": {
+      "codepoint": "U+9061",
+      "position": "1-33-44",
+      "jis": "414C",
+      "position_check": "matched"
+    },
+    "揃": {
+      "codepoint": "U+63C3",
+      "position": "1-34-23",
+      "jis": "4237",
+      "position_check": "matched"
+    },
+    "遜": {
+      "codepoint": "U+905C",
+      "position": "1-34-29",
+      "jis": "423D",
+      "position_check": "matched"
+    },
+    "腿": {
+      "codepoint": "U+817F",
+      "position": "1-34-60",
+      "jis": "425C",
+      "position_check": "matched"
+    },
+    "蛸": {
+      "codepoint": "U+86F8",
+      "position": "1-34-93",
+      "jis": "427D",
+      "position_check": "matched"
+    },
+    "辿": {
+      "codepoint": "U+8FBF",
+      "position": "1-35-09",
+      "jis": "4329",
+      "position_check": "reconciled_from_jis_hex_and_unicode",
+      "source_printed_position": "1-34-93"
+    },
+    "樽": {
+      "codepoint": "U+6A3D",
+      "position": "1-35-14",
+      "jis": "432E",
+      "position_check": "matched"
+    },
+    "歎": {
+      "codepoint": "U+6B4E",
+      "position": "1-35-23",
+      "jis": "4337",
+      "position_check": "matched"
+    },
+    "註": {
+      "codepoint": "U+8A3B",
+      "position": "1-35-80",
+      "jis": "4370",
+      "position_check": "matched"
+    },
+    "瀦": {
+      "codepoint": "U+7026",
+      "position": "1-35-85",
+      "jis": "4375",
+      "position_check": "matched"
+    },
+    "捗": {
+      "codepoint": "U+6357",
+      "position": "1-36-29",
+      "jis": "443D",
+      "position_check": "matched"
+    },
+    "槌": {
+      "codepoint": "U+69CC",
+      "position": "1-36-40",
+      "jis": "4448",
+      "position_check": "matched"
+    },
+    "鎚": {
+      "codepoint": "U+939A",
+      "position": "1-36-42",
+      "jis": "444A",
+      "position_check": "matched"
+    },
+    "辻": {
+      "codepoint": "U+8FBB",
+      "position": "1-36-52",
+      "jis": "4454",
+      "position_check": "matched"
+    },
+    "挺": {
+      "codepoint": "U+633A",
+      "position": "1-36-82",
+      "jis": "4472",
+      "position_check": "matched"
+    },
+    "鄭": {
+      "codepoint": "U+912D",
+      "position": "1-37-2",
+      "jis": "4522",
+      "position_check": "matched"
+    },
+    "擢": {
+      "codepoint": "U+64E2",
+      "position": "1-37-7",
+      "jis": "4527",
+      "position_check": "matched"
+    },
+    "溺": {
+      "codepoint": "U+6EBA",
+      "position": "1-37-14",
+      "jis": "452E",
+      "position_check": "matched"
+    },
+    "兎": {
+      "codepoint": "U+514E",
+      "position": "1-37-38",
+      "jis": "4546",
+      "position_check": "matched"
+    },
+    "堵": {
+      "codepoint": "U+5835",
+      "position": "1-37-40",
+      "jis": "4548",
+      "position_check": "matched"
+    },
+    "屠": {
+      "codepoint": "U+5C60",
+      "position": "1-37-43",
+      "jis": "454B",
+      "position_check": "matched"
+    },
+    "賭": {
+      "codepoint": "U+8CED",
+      "position": "1-37-50",
+      "jis": "4552",
+      "position_check": "matched"
+    },
+    "瀞": {
+      "codepoint": "U+701E",
+      "position": "1-38-52",
+      "jis": "4654",
+      "position_check": "matched"
+    },
+    "遁": {
+      "codepoint": "U+9041",
+      "position": "1-38-59",
+      "jis": "465B",
+      "position_check": "matched"
+    },
+    "謎": {
+      "codepoint": "U+8B0E",
+      "position": "1-38-70",
+      "jis": "4666",
+      "position_check": "matched"
+    },
+    "灘": {
+      "codepoint": "U+7058",
+      "position": "1-38-71",
+      "jis": "4667",
+      "position_check": "matched"
+    },
+    "楢": {
+      "codepoint": "U+6962",
+      "position": "1-38-74",
+      "jis": "466A",
+      "position_check": "matched"
+    },
+    "禰": {
+      "codepoint": "U+79B0",
+      "position": "1-39-9",
+      "jis": "4729",
+      "position_check": "matched"
+    },
+    "牌": {
+      "codepoint": "U+724C",
+      "position": "1-39-55",
+      "jis": "4757",
+      "position_check": "matched"
+    },
+    "這": {
+      "codepoint": "U+9019",
+      "position": "1-39-71",
+      "jis": "4767",
+      "position_check": "matched"
+    },
+    "秤": {
+      "codepoint": "U+79E4",
+      "position": "1-39-73",
+      "jis": "4769",
+      "position_check": "matched"
+    },
+    "駁": {
+      "codepoint": "U+99C1",
+      "position": "1-39-93",
+      "jis": "477D",
+      "position_check": "matched"
+    },
+    "箸": {
+      "codepoint": "U+7BB8",
+      "position": "1-40-4",
+      "jis": "4824",
+      "position_check": "matched"
+    },
+    "叛": {
+      "codepoint": "U+53DB",
+      "position": "1-40-32",
+      "jis": "4840",
+      "position_check": "matched"
+    },
+    "挽": {
+      "codepoint": "U+633D",
+      "position": "1-40-52",
+      "jis": "4854",
+      "position_check": "matched"
+    },
+    "誹": {
+      "codepoint": "U+8AB9",
+      "position": "1-40-80",
+      "jis": "4870",
+      "position_check": "matched"
+    },
+    "樋": {
+      "codepoint": "U+6A0B",
+      "position": "1-40-85",
+      "jis": "4875",
+      "position_check": "matched"
+    },
+    "稗": {
+      "codepoint": "U+7A17",
+      "position": "1-41-3",
+      "jis": "4923",
+      "position_check": "matched"
+    },
+    "逼": {
+      "codepoint": "U+903C",
+      "position": "1-41-15",
+      "jis": "492F",
+      "position_check": "matched"
+    },
+    "謬": {
+      "codepoint": "U+8B2C",
+      "position": "1-41-21",
+      "jis": "4935",
+      "position_check": "matched"
+    },
+    "豹": {
+      "codepoint": "U+8C79",
+      "position": "1-41-31",
+      "jis": "493F",
+      "position_check": "matched"
+    },
+    "廟": {
+      "codepoint": "U+5EDF",
+      "position": "1-41-32",
+      "jis": "4940",
+      "position_check": "matched"
+    },
+    "瀕": {
+      "codepoint": "U+7015",
+      "position": "1-41-46",
+      "jis": "494E",
+      "position_check": "matched"
+    },
+    "斧": {
+      "codepoint": "U+65A7",
+      "position": "1-41-64",
+      "jis": "4960",
+      "position_check": "matched"
+    },
+    "蔽": {
+      "codepoint": "U+853D",
+      "position": "1-42-35",
+      "jis": "4A43",
+      "position_check": "matched"
+    },
+    "瞥": {
+      "codepoint": "U+77A5",
+      "position": "1-42-45",
+      "jis": "4A4D",
+      "position_check": "matched"
+    },
+    "蔑": {
+      "codepoint": "U+8511",
+      "position": "1-42-46",
+      "jis": "4A4E",
+      "position_check": "matched"
+    },
+    "篇": {
+      "codepoint": "U+7BC7",
+      "position": "1-42-51",
+      "jis": "4A53",
+      "position_check": "matched"
+    },
+    "娩": {
+      "codepoint": "U+5A29",
+      "position": "1-42-58",
+      "jis": "4A5A",
+      "position_check": "matched"
+    },
+    "鞭": {
+      "codepoint": "U+97AD",
+      "position": "1-42-60",
+      "jis": "4A5C",
+      "position_check": "matched"
+    },
+    "庖": {
+      "codepoint": "U+5E96",
+      "position": "1-42-89",
+      "jis": "4A79",
+      "position_check": "matched"
+    },
+    "蓬": {
+      "codepoint": "U+84EC",
+      "position": "1-43-9",
+      "jis": "4B29",
+      "position_check": "matched"
+    },
+    "鱒": {
+      "codepoint": "U+9C52",
+      "position": "1-43-80",
+      "jis": "4B70",
+      "position_check": "matched"
+    },
+    "迄": {
+      "codepoint": "U+8FC4",
+      "position": "1-43-88",
+      "jis": "4B78",
+      "position_check": "matched"
+    },
+    "儲": {
+      "codepoint": "U+5132",
+      "position": "1-44-57",
+      "jis": "4C59",
+      "position_check": "matched"
+    },
+    "餅": {
+      "codepoint": "U+9905",
+      "position": "1-44-63",
+      "jis": "4C5F",
+      "position_check": "matched"
+    },
+    "籾": {
+      "codepoint": "U+7C7E",
+      "position": "1-44-66",
+      "jis": "4C62",
+      "position_check": "matched"
+    },
+    "爺": {
+      "codepoint": "U+723A",
+      "position": "1-44-76",
+      "jis": "4C6C",
+      "position_check": "matched"
+    },
+    "鑓": {
+      "codepoint": "U+9453",
+      "position": "1-44-90",
+      "jis": "4C7A",
+      "position_check": "matched"
+    },
+    "愈": {
+      "codepoint": "U+6108",
+      "position": "1-44-92",
+      "jis": "4C7C",
+      "position_check": "matched"
+    },
+    "猷": {
+      "codepoint": "U+7337",
+      "position": "1-45-18",
+      "jis": "4D32",
+      "position_check": "matched"
+    },
+    "漣": {
+      "codepoint": "U+6F23",
+      "position": "1-46-90",
+      "jis": "4E7A",
+      "position_check": "matched"
+    },
+    "煉": {
+      "codepoint": "U+7149",
+      "position": "1-46-91",
+      "jis": "4E7B",
+      "position_check": "matched"
+    },
+    "簾": {
+      "codepoint": "U+7C3E",
+      "position": "1-46-92",
+      "jis": "4E7C",
+      "position_check": "matched"
+    },
+    "榔": {
+      "codepoint": "U+6994",
+      "position": "1-47-17",
+      "jis": "4F31",
+      "position_check": "matched"
+    },
+    "屢": {
+      "codepoint": "U+5C62",
+      "position": "1-47-64",
+      "jis": "4F60",
+      "position_check": "matched"
+    },
+    "冤": {
+      "codepoint": "U+51A4",
+      "position": "1-49-45",
+      "jis": "514D",
+      "position_check": "matched"
+    },
+    "叟": {
+      "codepoint": "U+53DF",
+      "position": "1-50-55",
+      "jis": "5257",
+      "position_check": "matched"
+    },
+    "咬": {
+      "codepoint": "U+54AC",
+      "position": "1-50-91",
+      "jis": "527B",
+      "position_check": "matched"
+    },
+    "嘲": {
+      "codepoint": "U+5632",
+      "position": "1-51-62",
+      "jis": "535E",
+      "position_check": "matched"
+    },
+    "囀": {
+      "codepoint": "U+56C0",
+      "position": "1-51-83",
+      "jis": "5373",
+      "position_check": "matched"
+    },
+    "徘": {
+      "codepoint": "U+5F98",
+      "position": "1-55-49",
+      "jis": "5751",
+      "position_check": "matched"
+    },
+    "扁": {
+      "codepoint": "U+6241",
+      "position": "1-57-8",
+      "jis": "5928",
+      "position_check": "matched"
+    },
+    "棘": {
+      "codepoint": "U+68D8",
+      "position": "1-59-89",
+      "jis": "5B79",
+      "position_check": "matched"
+    },
+    "橙": {
+      "codepoint": "U+6A59",
+      "position": "1-60-84",
+      "jis": "5C74",
+      "position_check": "matched"
+    },
+    "狡": {
+      "codepoint": "U+72E1",
+      "position": "1-64-36",
+      "jis": "6044",
+      "position_check": "matched"
+    },
+    "甕": {
+      "codepoint": "U+7515",
+      "position": "1-65-17",
+      "jis": "6131",
+      "position_check": "matched"
+    },
+    "甦": {
+      "codepoint": "U+7526",
+      "position": "1-65-20",
+      "jis": "6134",
+      "position_check": "matched"
+    },
+    "疼": {
+      "codepoint": "U+75BC",
+      "position": "1-65-54",
+      "jis": "6156",
+      "position_check": "matched"
+    },
+    "祟": {
+      "codepoint": "U+795F",
+      "position": "1-67-14",
+      "jis": "632E",
+      "position_check": "matched"
+    },
+    "竈": {
+      "codepoint": "U+7AC8",
+      "position": "1-67-62",
+      "jis": "635E",
+      "position_check": "matched"
+    },
+    "筵": {
+      "codepoint": "U+7B75",
+      "position": "1-68-7",
+      "jis": "6427",
+      "position_check": "matched"
+    },
+    "篝": {
+      "codepoint": "U+7BDD",
+      "position": "1-68-32",
+      "jis": "6440",
+      "position_check": "matched"
+    },
+    "腱": {
+      "codepoint": "U+8171",
+      "position": "1-71-7",
+      "jis": "6727",
+      "position_check": "matched"
+    },
+    "艘": {
+      "codepoint": "U+8258",
+      "position": "1-71-59",
+      "jis": "675B",
+      "position_check": "matched"
+    },
+    "芒": {
+      "codepoint": "U+8292",
+      "position": "1-71-74",
+      "jis": "676A",
+      "position_check": "matched"
+    },
+    "虔": {
+      "codepoint": "U+8654",
+      "position": "1-73-42",
+      "jis": "694A",
+      "position_check": "matched"
+    },
+    "蜃": {
+      "codepoint": "U+8703",
+      "position": "1-73-71",
+      "jis": "6967",
+      "position_check": "matched"
+    },
+    "蠅": {
+      "codepoint": "U+8805",
+      "position": "1-74-4",
+      "jis": "6A24",
+      "position_check": "matched"
+    },
+    "訝": {
+      "codepoint": "U+8A1D",
+      "position": "1-75-35",
+      "jis": "6B43",
+      "position_check": "matched"
+    },
+    "靄": {
+      "codepoint": "U+9744",
+      "position": "1-80-43",
+      "jis": "704B",
+      "position_check": "matched"
+    },
+    "靱": {
+      "codepoint": "U+9771",
+      "position": "1-80-55",
+      "jis": "7057",
+      "position_check": "matched"
+    },
+    "騙": {
+      "codepoint": "U+9A19",
+      "position": "1-81-57",
+      "jis": "7159",
+      "position_check": "matched"
+    },
+    "鴉": {
+      "codepoint": "U+9D09",
+      "position": "1-82-77",
+      "jis": "726D",
+      "position_check": "matched"
+    }
+  },
+  "separately_added_2004": [
+    {
+      "existing_character": "倶",
+      "existing_codepoint": "U+5036",
+      "existing_position": "1-22-70",
+      "added_character": "俱",
+      "added_codepoint": "U+4FF1",
+      "added_position": "1-14-1",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "剥",
+      "existing_codepoint": "U+5265",
+      "existing_position": "1-39-77",
+      "added_character": "剝",
+      "added_codepoint": "U+525D",
+      "added_position": "1-15-94",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "叱",
+      "existing_codepoint": "U+53F1",
+      "existing_position": "1-28-24",
+      "added_character": "𠮟",
+      "added_codepoint": "U+20B9F",
+      "added_position": "1-47-52",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "呑",
+      "existing_codepoint": "U+5451",
+      "existing_position": "1-38-61",
+      "added_character": "吞",
+      "added_codepoint": "U+541E",
+      "added_position": "1-47-94",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "嘘",
+      "existing_codepoint": "U+5618",
+      "existing_position": "1-17-19",
+      "added_character": "噓",
+      "added_codepoint": "U+5653",
+      "added_position": "1-84-7",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "妍",
+      "existing_codepoint": "U+598D",
+      "existing_position": "1-53-11",
+      "added_character": "姸",
+      "added_codepoint": "U+59F8",
+      "added_position": "1-94-90",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "屏",
+      "existing_codepoint": "U+5C4F",
+      "existing_position": "1-54-2",
+      "added_character": "屛",
+      "added_codepoint": "U+5C5B",
+      "added_position": "1-94-91",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "并",
+      "existing_codepoint": "U+5E76",
+      "existing_position": "1-54-85",
+      "added_character": "幷",
+      "added_codepoint": "U+5E77",
+      "added_position": "1-94-92",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "痩",
+      "existing_codepoint": "U+75E9",
+      "existing_position": "1-33-73",
+      "added_character": "瘦",
+      "added_codepoint": "U+7626",
+      "added_position": "1-94-93",
+      "position_check": "matched"
+    },
+    {
+      "existing_character": "繋",
+      "existing_codepoint": "U+7E4B",
+      "existing_position": "1-23-50",
+      "added_character": "繫",
+      "added_codepoint": "U+7E6B",
+      "added_position": "1-94-94",
+      "position_check": "matched"
+    }
+  ],
+  "separately_restored_2000": [
+    {
+      "existing_character": "唖",
+      "existing_codepoint": "U+5516",
+      "existing_jis": "3022",
+      "restored_character": "啞",
+      "restored_codepoint": "U+555E",
+      "jis_0213": "2F28"
+    },
+    {
+      "existing_character": "焔",
+      "existing_codepoint": "U+7114",
+      "existing_jis": "316B",
+      "restored_character": "焰",
+      "restored_codepoint": "U+7130",
+      "jis_0213": "7751"
+    },
+    {
+      "existing_character": "鴎",
+      "existing_codepoint": "U+9D0E",
+      "existing_jis": "322A",
+      "restored_character": "鷗",
+      "restored_codepoint": "U+9DD7",
+      "jis_0213": "7E65"
+    },
+    {
+      "existing_character": "噛",
+      "existing_codepoint": "U+565B",
+      "existing_jis": "337A",
+      "restored_character": "嚙",
+      "restored_codepoint": "U+5699",
+      "jis_0213": "8859"
+    },
+    {
+      "existing_character": "侠",
+      "existing_codepoint": "U+4FA0",
+      "existing_jis": "3622",
+      "restored_character": "俠",
+      "restored_codepoint": "U+4FE0",
+      "jis_0213": "87B8"
+    },
+    {
+      "existing_character": "躯",
+      "existing_codepoint": "U+8EAF",
+      "existing_jis": "366D",
+      "restored_character": "軀",
+      "restored_codepoint": "U+8EC0",
+      "jis_0213": "6054"
+    },
+    {
+      "existing_character": "鹸",
+      "existing_codepoint": "U+9E78",
+      "existing_jis": "3834",
+      "restored_character": "鹼",
+      "restored_codepoint": "U+9E7C",
+      "jis_0213": "EFE8"
+    },
+    {
+      "existing_character": "麹",
+      "existing_codepoint": "U+9EB9",
+      "existing_jis": "396D",
+      "restored_character": "麴",
+      "restored_codepoint": "U+9EB4",
+      "jis_0213": "EFED"
+    },
+    {
+      "existing_character": "屡",
+      "existing_codepoint": "U+5C61",
+      "existing_jis": "3C48",
+      "restored_character": "屢",
+      "restored_codepoint": "U+5C62",
+      "jis_0213": "9880"
+    },
+    {
+      "existing_character": "繍",
+      "existing_codepoint": "U+7E4D",
+      "existing_jis": "3D2B",
+      "restored_character": "繡",
+      "restored_codepoint": "U+7E61",
+      "jis_0213": "EDB4"
+    },
+    {
+      "existing_character": "蒋",
+      "existing_codepoint": "U+848B",
+      "existing_jis": "3E55",
+      "restored_character": "蔣",
+      "restored_codepoint": "U+8523",
+      "jis_0213": "EE55"
+    },
+    {
+      "existing_character": "醤",
+      "existing_codepoint": "U+91A4",
+      "existing_jis": "3E5F",
+      "restored_character": "醬",
+      "restored_codepoint": "U+91AC",
+      "jis_0213": "EEF7"
+    },
+    {
+      "existing_character": "蝉",
+      "existing_codepoint": "U+8749",
+      "existing_jis": "4066",
+      "restored_character": "蟬",
+      "restored_codepoint": "U+87EC",
+      "jis_0213": "EE82"
+    },
+    {
+      "existing_character": "掻",
+      "existing_codepoint": "U+63BB",
+      "existing_jis": "415F",
+      "restored_character": "搔",
+      "restored_codepoint": "U+6414",
+      "jis_0213": "EAF4"
+    },
+    {
+      "existing_character": "騨",
+      "existing_codepoint": "U+9A28",
+      "existing_jis": "424D",
+      "restored_character": "驒",
+      "restored_codepoint": "U+9A52",
+      "jis_0213": "EFB2"
+    },
+    {
+      "existing_character": "箪",
+      "existing_codepoint": "U+7BAA",
+      "existing_jis": "433D",
+      "restored_character": "簞",
+      "restored_codepoint": "U+7C1E",
+      "jis_0213": "ED89"
+    },
+    {
+      "existing_character": "掴",
+      "existing_codepoint": "U+63B4",
+      "existing_jis": "444F",
+      "restored_character": "摑",
+      "restored_codepoint": "U+6451",
+      "jis_0213": "EAF7"
+    },
+    {
+      "existing_character": "填",
+      "existing_codepoint": "U+586B",
+      "existing_jis": "4536",
+      "restored_character": "塡",
+      "restored_codepoint": "U+5861",
+      "jis_0213": "8877"
+    },
+    {
+      "existing_character": "顛",
+      "existing_codepoint": "U+985B",
+      "existing_jis": "453F",
+      "restored_character": "顚",
+      "restored_codepoint": "U+985A",
+      "jis_0213": "EFA1"
+    },
+    {
+      "existing_character": "祷",
+      "existing_codepoint": "U+7977",
+      "existing_jis": "4578",
+      "restored_character": "禱",
+      "restored_codepoint": "U+79B1",
+      "jis_0213": "ED62"
+    },
+    {
+      "existing_character": "涜",
+      "existing_codepoint": "U+6D9C",
+      "existing_jis": "4642",
+      "restored_character": "瀆",
+      "restored_codepoint": "U+7006",
+      "jis_0213": "EC5C"
+    },
+    {
+      "existing_character": "嚢",
+      "existing_codepoint": "U+56A2",
+      "existing_jis": "4739",
+      "restored_character": "囊",
+      "restored_codepoint": "U+56CA",
+      "jis_0213": "885F"
+    },
+    {
+      "existing_character": "溌",
+      "existing_codepoint": "U+6E8C",
+      "existing_jis": "482E",
+      "restored_character": "潑",
+      "restored_codepoint": "U+6F51",
+      "jis_0213": "EC48"
+    },
+    {
+      "existing_character": "醗",
+      "existing_codepoint": "U+9197",
+      "existing_jis": "4830",
+      "restored_character": "醱",
+      "restored_codepoint": "U+91B1",
+      "jis_0213": "EEF8"
+    },
+    {
+      "existing_character": "頬",
+      "existing_codepoint": "U+982C",
+      "existing_jis": "4B4B",
+      "restored_character": "頰",
+      "restored_codepoint": "U+9830",
+      "jis_0213": "EF9A"
+    },
+    {
+      "existing_character": "麺",
+      "existing_codepoint": "U+9EBA",
+      "existing_jis": "4C4D",
+      "restored_character": "麵",
+      "restored_codepoint": "U+9EB5",
+      "jis_0213": "EFEE"
+    },
+    {
+      "existing_character": "莱",
+      "existing_codepoint": "U+83B1",
+      "existing_jis": "4D69",
+      "restored_character": "萊",
+      "restored_codepoint": "U+840A",
+      "jis_0213": "EE45"
+    },
+    {
+      "existing_character": "蝋",
+      "existing_codepoint": "U+874B",
+      "existing_jis": "4F39",
+      "restored_character": "蠟",
+      "restored_codepoint": "U+881F",
+      "jis_0213": "EE87"
+    },
+    {
+      "existing_character": "攅",
+      "existing_codepoint": "U+6505",
+      "existing_jis": "5A39",
+      "restored_character": "攢",
+      "restored_codepoint": "U+6522",
+      "jis_0213": "EB45"
+    }
+  ]
+}

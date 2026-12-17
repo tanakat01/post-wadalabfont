@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="和田研フォントキットを引き継ぐ日本語フォント生成実験。組立明朝、角ゴシック、丸ゴシックの試し刷り、TrueType、骨格データ、再現手順。">
+  <title>和田研フォント再構築</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <header class="top wrap">
+    <a class="brand" href="./">和田研フォント再構築</a>
+    <nav aria-label="ページ内">
+      <a href="#fonts">試作フォント</a>
+      <a href="#data">骨格データ</a>
+      <a href="#research">実験記録</a>
+      <a href="https://github.com/tanakat01/post-wadalabfont">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">組立明朝と<br>組立ゴシック</h1>
+        <p>和田研フォントキットの部品骨格と組合せを引き継ぎ、Python で日本語フォントを組み立てる実験です。</p>
+        <p class="coverage">11,462 符号位置 · 漢字 10,138 字 · TrueType</p>
+      </div>
+      <figure>
+        <a href="kumitate_gothic/corner_detail.png">
+          <img src="kumitate_gothic/corner_detail.png" alt="口の左上の比較。Takao ゴシックと角ゴシックは直角、丸ゴシックは接合の外側が丸い。" width="1190" height="545">
+        </a>
+        <figcaption>「口」の接合部。Takao、角ゴシック、丸ゴシックの比較。</figcaption>
+      </figure>
+    </section>
+
+    <section id="fonts" class="section" aria-labelledby="fonts-title">
+      <h2 id="fonts-title">試作フォント</h2>
+      <div class="two-columns">
+        <article class="font">
+          <h3>組立明朝</h3>
+          <a class="specimen" href="kumitate_mincho/weight_specimen.png">
+            <img src="kumitate_mincho/weight_specimen.png" alt="組立明朝の Light、Regular、SemiBold の試し刷り" loading="lazy">
+          </a>
+          <ul class="downloads" aria-label="組立明朝の TrueType をダウンロード">
+            <li><a href="kumitate_mincho/KumitateMincho-Light.ttf" download>Light <span>TTF</span></a></li>
+            <li><a href="kumitate_mincho/KumitateMincho-Regular.ttf" download>Regular <span>TTF</span></a></li>
+            <li><a href="kumitate_mincho/KumitateMincho-SemiBold.ttf" download>SemiBold <span>TTF</span></a></li>
+          </ul>
+          <a class="document" href="https://github.com/tanakat01/post-wadalabfont/blob/main/KUMITATE_MINCHO.md">明朝の生成方法と検証</a>
+        </article>
+        <article class="font">
+          <h3>組立ゴシック</h3>
+          <a class="specimen" href="kumitate_gothic/specimen.png">
+            <img src="kumitate_gothic/specimen.png" alt="Takao ゴシック、組立角ゴシック、組立丸ゴシックの試し刷り" loading="lazy" width="1530" height="1290">
+          </a>
+          <ul class="downloads" aria-label="組立ゴシックの TrueType をダウンロード">
+            <li><a href="kumitate_gothic/KumitateGothic-Regular.ttf" download>角ゴシック <span>TTF</span></a></li>
+            <li><a href="kumitate_gothic/KumitateMaruGothic-Regular.ttf" download>丸ゴシック <span>TTF</span></a></li>
+          </ul>
+          <a class="document" href="https://github.com/tanakat01/post-wadalabfont/blob/main/KUMITATE_GOTHIC.md">ゴシックの生成方法と検証</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="data" class="section resource-section" aria-labelledby="data-title">
+      <h2 id="data-title">骨格データ</h2>
+      <ul class="resources">
+        <li><a href="takao_kanji_completion/recipes.json" download>漢字の組合せ表</a><span>JSON</span></li>
+        <li><a href="takao_kanji_completion/takao_components.json" download>補完した明朝部品</a><span>JSON</span></li>
+        <li><a href="takao_gothic_skeletons/reference_skeletons.jsonl.gz" download>Takao ゴシックの参照骨格</a><span>JSONL.GZ</span></li>
+        <li><a href="kumitate_gothic/gothic_components.json.gz" download>明朝由来のゴシック部品</a><span>JSON.GZ</span></li>
+        <li><a href="kumitate_gothic/combined_skeletons.jsonl.gz" download>角・丸で共有する組立骨格と生成経路</a><span>JSONL.GZ</span></li>
+      </ul>
+    </section>
+
+    <section id="research" class="section resource-section" aria-labelledby="research-title">
+      <h2 id="research-title">実験記録</h2>
+      <div class="links-grid">
+        <div>
+          <h3>ブラウザーで比較</h3>
+          <ul>
+            <li><a href="takao_python_results/">Takao 明朝の輪郭と骨格</a></li>
+            <li><a href="takao_python_gothic_results/">Takao ゴシックの輪郭と骨格</a></li>
+            <li><a href="takao_python_jis_results/">JIS 字形差</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>方法と再現</h3>
+          <ul>
+            <li><a href="https://github.com/tanakat01/post-wadalabfont/blob/main/DESIGN.md">スケルトンと組合せの設計</a></li>
+            <li><a href="https://github.com/tanakat01/post-wadalabfont/blob/main/PYTHON_REPRODUCTION.md">旧キットの Python 移植</a></li>
+            <li><a href="https://github.com/tanakat01/post-wadalabfont/blob/main/TAKAO_KANJI_COMPLETION.md">漢字組合せの補完</a></li>
+            <li><a href="https://github.com/tanakat01/post-wadalabfont/tree/main/takao_experiment">Python ソースと実行手順</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <a href="https://github.com/tanakat01/wadalabfont">和田研フォントキット</a>
+    <a href="takao_experiment/IPA_Font_License_Agreement_v1.0.txt">IPA フォントライセンス</a>
+    <a href="https://github.com/tanakat01/post-wadalabfont#出典と配布条件">出典と配布条件</a>
+  </footer>
+</body>
+</html>

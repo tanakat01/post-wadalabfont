@@ -1,0 +1,6 @@
+character,codepoint,jis_class,legacy_structure,candidate,legacy_affine_mean,legacy_warp_mean,candidate_affine_mean,candidate_warp_mean
+榊,U+698A,jis2004-example-change,(yoko きへん 神),(yoko きへん (yoko 示へん 申)),7.442035025706483,6.434368761038836,4.565637460634538,3.2635341798522477
+噌,U+564C,jis2004-example-change,(yoko くちへん 曽),(yoko くちへん 曾),5.010203101265481,4.039616727682928,6.200342956737708,6.058885223466415
+祇,U+7947,jis2004-example-change,(yoko しめすへん 氏),(yoko 示へん 氏),10.244189561502731,9.061154255131482,6.7184092346184805,4.518314172332066
+祁,U+7941,jis2004-example-change,(yoko しめすへん おおざと),(yoko 示へん おおざと),10.029575046845038,9.526619012321742,6.009600702146679,3.4304714013827375
+禰,U+79B0,jis2004-example-change,(yoko しめすへん 爾),(yoko 示へん 爾),6.0211467146353455,5.91927006891908,4.481155885819092,3.2621582391189206

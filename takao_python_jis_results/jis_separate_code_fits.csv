@@ -1,0 +1,7 @@
+character,codepoint,jis_class,structure,affine_mean
+鴎,U+9D0E,jis1997-disunified-base,(yoko 区 鳥),3.872247030243753
+鷗,U+9DD7,jis2000-separate-restoration,(yoko 區 鳥),4.186071356974551
+唖,U+5516,jis1997-disunified-base,(yoko くちへん 亜),2.191070198759021
+啞,U+555E,jis2000-separate-restoration,(yoko くちへん 亞),3.159935482998569
+呑,U+5451,jis2004-separate-base,(tate 夭 口),7.094303587089427
+吞,U+541E,jis2004-separate-addition,(tate 天 口),8.604560696436256
